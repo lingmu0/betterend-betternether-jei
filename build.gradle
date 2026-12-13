@@ -1,0 +1,78 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'BlameJared'
+        url = 'https://maven.blamejared.com/'
+    }
+    maven {
+        name = 'Ambertation'
+        url = 'https://maven.ambertation.de/releases'
+    }
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    modCompileOnly "mezz.jei:jei-${project.minecraft_version}-fabric-api:${project.jei_version}"
+    modLocalRuntime "mezz.jei:jei-${project.minecraft_version}-fabric:${project.jei_version}"
+
+    modCompileOnly "org.betterx:worldweaver:${project.wover_version}"
+    modCompileOnly "maven.modrinth:bclib:${project.bclib_version}"
+    modCompileOnly "maven.modrinth:betterend:${project.betterend_version}"
+    modCompileOnly "maven.modrinth:betternether:${project.betternether_version}"
+
+    modLocalRuntime "org.betterx:worldweaver:${project.wover_version}"
+    modLocalRuntime "maven.modrinth:bclib:${project.bclib_version}"
+    modLocalRuntime "maven.modrinth:betterend:${project.betterend_version}"
+    modLocalRuntime "maven.modrinth:betternether:${project.betternether_version}"
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'mod_id', project.mod_id
+
+    filesMatching('fabric.mod.json') {
+        expand(
+            'version': project.version,
+            'mod_id': project.mod_id
+        )
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+tasks.withType(Jar).configureEach {
+    from('LICENSE') {
+        rename { "${it}_${project.archives_base_name}" }
+    }
+}

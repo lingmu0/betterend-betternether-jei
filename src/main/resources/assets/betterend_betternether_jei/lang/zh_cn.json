@@ -1,0 +1,22 @@
+{
+  "category.betterend_betternether_jei.alloying": "合金熔炼",
+  "category.betterend_betternether_jei.anvil_smithing": "铁砧锻造",
+  "category.betterend_betternether_jei.anvil.level": "铁砧等级：%s",
+  "category.betterend_betternether_jei.anvil.damage": "锤子耐久消耗：%s",
+  "category.betterend_betternether_jei.anvil.input_count": "单次消耗数量：%s",
+  "category.betterend_betternether_jei.infusion": "注魔仪式",
+  "category.betterend_betternether_jei.infusion.time": "耗时：%s 秒",
+  "category.betterend_betternether_jei.infusion.north": "北侧基座",
+  "category.betterend_betternether_jei.infusion.north_east": "东北侧基座",
+  "category.betterend_betternether_jei.infusion.east": "东侧基座",
+  "category.betterend_betternether_jei.infusion.south_east": "东南侧基座",
+  "category.betterend_betternether_jei.infusion.south": "南侧基座",
+  "category.betterend_betternether_jei.infusion.south_west": "西南侧基座",
+  "category.betterend_betternether_jei.infusion.west": "西侧基座",
+  "category.betterend_betternether_jei.infusion.north_west": "西北侧基座",
+  "category.betterend_betternether_jei.alloying_fuel": "末地石熔炉燃料",
+  "category.betterend_betternether_jei.alloying_fuel.burn_time": "燃烧时间：%s 秒",
+  "category.betterend_betternether_jei.alloying_fuel.smelt_count": "可熔炼 %s 个物品",
+  "info.betterend_betternether_jei.cincinnasite_forge": "可以以2倍速度烧炼所有熔炉配方，同时燃料消耗速度也为2倍。",
+  "info.betterend_betternether_jei.nether_brewing_stand": "可酿造原版药水以及更好的下界专属配方（桶状仙人掌 + 玻璃瓶 -> 水瓶，钩状蘑菇 + 粗制药水 -> 治疗药水）。"
+}

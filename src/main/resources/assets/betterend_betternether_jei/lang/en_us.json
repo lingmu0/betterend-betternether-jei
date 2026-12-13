@@ -1,0 +1,22 @@
+{
+  "category.betterend_betternether_jei.alloying": "Alloying",
+  "category.betterend_betternether_jei.anvil_smithing": "Anvil Smithing",
+  "category.betterend_betternether_jei.anvil.level": "Anvil Tier: %s",
+  "category.betterend_betternether_jei.anvil.damage": "Hammer Damage: -%s",
+  "category.betterend_betternether_jei.anvil.input_count": "Required Count: %s",
+  "category.betterend_betternether_jei.infusion": "Infusion Ritual",
+  "category.betterend_betternether_jei.infusion.time": "Time: %ss",
+  "category.betterend_betternether_jei.infusion.north": "North Pedestal",
+  "category.betterend_betternether_jei.infusion.north_east": "North-East Pedestal",
+  "category.betterend_betternether_jei.infusion.east": "East Pedestal",
+  "category.betterend_betternether_jei.infusion.south_east": "South-East Pedestal",
+  "category.betterend_betternether_jei.infusion.south": "South Pedestal",
+  "category.betterend_betternether_jei.infusion.south_west": "South-West Pedestal",
+  "category.betterend_betternether_jei.infusion.west": "West Pedestal",
+  "category.betterend_betternether_jei.infusion.north_west": "North-West Pedestal",
+  "category.betterend_betternether_jei.alloying_fuel": "End Stone Smelter Fuel",
+  "category.betterend_betternether_jei.alloying_fuel.burn_time": "Burn Time: %ss",
+  "category.betterend_betternether_jei.alloying_fuel.smelt_count": "Smelts %s items",
+  "info.betterend_betternether_jei.cincinnasite_forge": "Smelts all furnace recipes at 2x speed while consuming fuel twice as fast.",
+  "info.betterend_betternether_jei.nether_brewing_stand": "Brews vanilla potions as well as BetterNether recipes (Barrel Cactus + Glass Bottle -> Water Bottle, Hook Mushroom + Awkward Potion -> Potion of Healing)."
+}
